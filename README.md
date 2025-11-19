@@ -1,20 +1,44 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏋️‍♂️ Sporcu Dostu – Ürün İnceleme ve Sporcu Odaklı Bilgi Platformu
 
-# Run and deploy your AI Studio app
+Sporcu Dostu, sporcuların ihtiyaç duyduğu ürün incelemeleri, beslenme önerileri, supplement bilgileri ve topluluk yorumlarını bir araya getiren modern bir web platformudur.  
+React + Vite teknolojisi ile geliştirilmiş hızlı, sade ve tamamen kullanıcı dostu bir yapıya sahiptir.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1WgmFcDKUk8tg-lDWxxFAlwtE5m6Bcfsf
+## 🚀 Özellikler
 
-## Run Locally
+- ✔️ Modern ve hızlı **React + Vite** altyapısı  
+- ✔️ Şık ve sade kullanıcı arayüzü  
+- ✔️ Admin paneli (ürün ekleme & yönetim taslakları)  
+- ✔️ Mobil uyumlu tasarım  
+- ✔️ Kullanıcı yorumları ve ürün değerlendirme alanları  
+- ✔️ SEO dostu sayfa yapısı  
 
-**Prerequisites:**  Node.js
+---
+
+## 📁 Proje Yapısı
+
+src/
+├── components/ # UI bileşenleri
+├── pages/ # Sayfalar
+├── context/ # Global context yönetimi
+├── data.ts # Geçici ürün veri kaynağı
+├── types.ts # Veri modelleri
+├── App.tsx # Uygulama giriş bileşeni
+└── index.tsx # Ana render noktası
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+---
+
+## 🛠️ Kurulum
+
+### Gerekli Araçlar
+- Node.js (18+)
+- NPM veya Yarn
+
+### Kurulum adımları:
+```bash
+npm install
+npm run dev
+
